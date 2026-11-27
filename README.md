@@ -104,3 +104,4 @@ python New_models/build_6modes_new.py
 Released under the **MIT License**.
 
 - **Issues & Support:** [GitHub Issues](https://github.com/Imagiyy/Thermal-Profiling-with-and-without-FPU/issues)
+- **Direct Contact:** [zuwiabrar@gmail.com](mailto:zuwiabrar@gmail.com)
