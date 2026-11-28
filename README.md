@@ -16,8 +16,8 @@ Bare-metal C **dual-horizon (`+3s` & `+10s`) TinyML thermal profiling** and 6-mo
 Prerequisites: **Python 3.8+** (`pip`).
 
 ```bash
-git clone https://github.com/Imagiyy/Thermal-Profiling-with-and-without-FPU.git
-cd Thermal-Profiling-with-and-without-FPU
+git clone https://github.com/Imagiyy/STM32-TinyML-Thermal-Profiling-SIMD-vs-FPU.git
+cd STM32-TinyML-Thermal-Profiling-SIMD-vs-FPU
 
 pip install -r requirements.txt
 pip install -r ml_model/requirements.txt
@@ -107,5 +107,5 @@ python New_models/build_6modes_new.py
 
 Released under the **MIT License**.
 
-- **Issues & Support:** [GitHub Issues](https://github.com/Imagiyy/Thermal-Profiling-with-and-without-FPU/issues)
+- **Issues & Support:** [GitHub Issues](https://github.com/Imagiyy/STM32-TinyML-Thermal-Profiling-SIMD-vs-FPU/issues)
 - **Direct Contact:** [zuwiabrar@gmail.com](mailto:zuwiabrar@gmail.com)
