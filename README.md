@@ -40,6 +40,8 @@ flowchart LR
     MCU -->|"USART2 115200"| API["FastAPI WebSocket<br/>& Chart.js (:8000)"]
 ```
 
+![ThermoGuard Hardware Testbed Setup](docs/hardware_setup.png)
+
 | STM32 Pin | Peripheral / Bus | Connected Hardware | Purpose |
 | :--- | :--- | :--- | :--- |
 | `PB8` / `PB9` | `I2C1` (SCL / SDA, `AF4`) | `INA219` (`0x40`), `BME280` (`0x76`/`0x77`) | `V_in`, current (`100 mΩ` shunt) & ambient temperature |
@@ -90,7 +92,9 @@ python New_models/build_6modes_new.py
 ├── New_models/             # Dual-horizon MLP trainer & 6-mode C generator
 ├── ml_model/               # Original single-head baseline model (preserved)
 ├── dataset/                # Experimental thermal CSV captures (10Ω, 20Ω, noload, zero)
-└── docs/LATENCY_DERIVATION.md  # Full cycle-by-cycle ARM Cortex-M4 derivation
+└── docs/
+    ├── LATENCY_DERIVATION.md  # Full cycle-by-cycle ARM Cortex-M4 derivation
+    └── hardware_setup.png     # Labeled STM32F401RE & KA7808 hardware testbed photo
 ```
 
 </details>
